@@ -1052,7 +1052,7 @@
     <price>7.95</price>
     <actieprijs>5.96</actieprijs>
     <quantity>0</quantity>
-    <available>true</available>
+    <available>false</available>
     <handle>biologische-carobe-poeder</handle>
     <option1/>
   </product>
@@ -1184,7 +1184,7 @@
     <price>23.95</price>
     <actieprijs>17.96</actieprijs>
     <quantity>0</quantity>
-    <available>true</available>
+    <available>false</available>
     <handle>biologische-amandel-proteine-50</handle>
     <option1/>
   </product>
