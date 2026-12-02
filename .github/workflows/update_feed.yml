@@ -1,9 +1,18 @@
 name: Mattisson Feed Updater
 
+# Sinds 02-12-2026: beschikbaarheid uit het DEALERPORTAAL (portaal.py), niet meer uit
+# mattisson.nl (scraper.py), want die zit sinds 22-11 achter een botcheck die we niet
+# omzeilen. Prijzen/barcodes/handles blijven uit de vorige feed (adviesprijs staat niet
+# in het portaal). Secrets: MATTISSON_GEBRUIKER, MATTISSON_WACHTWOORD.
+
 on:
   schedule:
-    # 2x per dag (06:00 en 18:00 UTC) voor prijs + beschikbaarheid.
+    # 2x per dag (05:00 en 17:00 UTC).
     - cron: "0 5,17 * * *"
+  push:
+    paths:
+      - "portaal.py"
+      - ".github/workflows/update_feed.yml"
   workflow_dispatch:
 
 # De bot moet de bijgewerkte XML kunnen terugpushen naar de repo.
@@ -22,13 +31,18 @@ jobs:
           python-version: "3.11"
       - name: Dependencies installeren
         run: pip install -r requirements.txt
-      - name: Scraper draaien
-        run: python scraper.py
+      - name: Tests
+        run: python test_portaal.py
+      - name: Portaal uitlezen
+        env:
+          MATTISSON_GEBRUIKER: ${{ secrets.MATTISSON_GEBRUIKER }}
+          MATTISSON_WACHTWOORD: ${{ secrets.MATTISSON_WACHTWOORD }}
+        run: python portaal.py
       - name: XML committen en pushen
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add mattisson_feed.xml
-          git diff --staged --quiet || git commit -m "🔄 Feed bijgewerkt: $(date -u '+%Y-%m-%d %H:%M UTC')"
+          git add mattisson_feed.xml mattisson_leverdata.json portaal_verkenning.json
+          git diff --staged --quiet || git commit -m "🔄 Feed bijgewerkt (portaal): $(date -u '+%Y-%m-%d %H:%M UTC')"
           git pull --rebase origin main
           git push

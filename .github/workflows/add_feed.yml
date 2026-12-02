@@ -5,8 +5,8 @@ name: Mattisson ADD-feed Updater
 # Draait 1x per week — nieuwe producten verschijnen niet vaak.
 
 on:
-  schedule:
-    - cron: "0 3 * * 1"
+  # schedule UIT sinds 02-12-2026: mattisson.nl zit achter een botcheck (Anubis), elke run faalde.
+  # Nieuwe artikelen komen voortaan uit het dealerportaal (nog te bouwen); tot dan alleen met de hand.
   workflow_dispatch:
 
 permissions:

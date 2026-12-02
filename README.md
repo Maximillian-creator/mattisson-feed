@@ -1,5 +1,12 @@
 # Mattisson feeds → Stock Sync
 
+> **02-12-2026: de update-feed komt uit het dealerportaal** (`portaal.py`, shop.app4sales.net/Mattisson,
+> inloggen met het dealeraccount via de secrets `MATTISSON_GEBRUIKER`/`MATTISSON_WACHTWOORD`).
+> mattisson.nl zit sinds 22-11 achter een botcheck (Anubis) die we niet omzeilen; `scraper.py` en
+> `add_scraper.py` draaien daardoor niet meer. Beschikbaarheid = voorraadkleur in het portaal
+> (green/orange = te koop, red of niet in het portaal = dicht). Prijzen, barcodes en handles blijven
+> uit de vorige feed (de adviesprijs staat niet in het portaal). Verwachte leverdata: `mattisson_leverdata.json`.
+
 Haalt de catalogus van **Mattisson Healthstyle** (`mattisson.nl`) op en genereert
 twee XML-feeds voor [Stock Sync](https://stock-sync.com). Beide draaien
 automatisch via GitHub Actions; je hoeft niets handmatig te doen.
