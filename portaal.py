@@ -136,6 +136,14 @@ def zonder_prijzen(obj):
     return obj
 
 
+def zonder_prijzen_tekst(tekst):
+    """Foutantwoord voor in een openbare annotatie: als het JSON is, zonder prijsvelden."""
+    try:
+        return json.dumps(zonder_prijzen(json.loads(tekst)), ensure_ascii=False)
+    except ValueError:
+        return tekst
+
+
 def ean_uit_details(det):
     """Zoek de EAN in het detailantwoord, waar die ook staat (veldnaam of vrij veld)."""
     gevonden = []
@@ -299,5 +307,25 @@ def main():
     print(f"Klaar in {time.time() - start:.0f}s")
 
 
+def _meld(niveau, tekst):
+    """GitHub-annotatie: leesbaar via de openbare API, ook zonder toegang tot de log.
+    Nooit inloggegevens of prijzen in `tekst` stoppen."""
+    print(f"::{niveau}::{' '.join(str(tekst).split())[:900]}")
+
+
 if __name__ == "__main__":
-    sys.exit(main())
+    try:
+        main()
+        _meld("notice", open(VERKENNING, encoding="utf-8").read()[:900])
+    except SystemExit as e:
+        if e.code not in (None, 0):
+            _meld("error", e.code)
+        raise
+    except requests.HTTPError as e:
+        r = e.response
+        _meld("error", f"HTTP {r.status_code} op {r.request.method} {r.url.split('?')[0]}: "
+                       f"{zonder_prijzen_tekst(r.text)[:300]}")
+        raise
+    except Exception as e:  # noqa: BLE001
+        _meld("error", f"{type(e).__name__}: {e}")
+        raise
