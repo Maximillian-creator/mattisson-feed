@@ -9,8 +9,7 @@ on:
     paths:
       - "portaal.py"
       - ".github/workflows/portaal_schaduw.yml"
-  schedule:
-    - cron: "20 5,17 * * *"
+  # schedule staat uit tot het inloggen werkt (anders telkens een mislukte login -> risico op blokkade)
   workflow_dispatch:
 
 permissions:

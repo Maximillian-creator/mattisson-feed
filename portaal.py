@@ -62,10 +62,16 @@ class Portaal:
         self.diag = (f"gebruiker {len(gebruiker)} tekens{', e-mail' if '@' in gebruiker else ''}"
                      f"{', spatie/regeleinde aan de rand' if gebruiker != gebruiker.strip() else ''}; "
                      f"wachtwoord {len(wachtwoord)} tekens"
-                     f"{', spatie/regeleinde aan de rand' if wachtwoord != wachtwoord.strip() else ''}")
+                     f"{', spatie/regeleinde aan de rand' if wachtwoord != wachtwoord.strip() else ''}"
+                     f"{', bevat niet-ASCII-tekens' if not (gebruiker + wachtwoord).isascii() else ''}")
         gebruiker, wachtwoord = gebruiker.strip(), wachtwoord.strip("\r\n")
         self.s = sessie or requests.Session()
-        token = base64.b64encode(f"{gebruiker}:{wachtwoord}".encode()).decode()
+        paar = f"{gebruiker}:{wachtwoord}"
+        try:  # zoals btoa() in de portaal-app: Latin-1, niet UTF-8 (verschilt bij é, ë, £, §)
+            ruw = paar.encode("latin-1")
+        except UnicodeEncodeError:
+            ruw = paar.encode("utf-8")
+        token = base64.b64encode(ruw).decode()
         self.s.headers.update({
             "Authorization": f"Basic {token}",
             "OptP4S": "V2",
