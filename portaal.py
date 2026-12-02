@@ -58,6 +58,12 @@ NIET_BESCHIKBAAR = {"red"}
 
 class Portaal:
     def __init__(self, gebruiker, wachtwoord, sessie=None):
+        # Alleen vormkenmerken voor de foutmelding, nooit de waarden zelf.
+        self.diag = (f"gebruiker {len(gebruiker)} tekens{', e-mail' if '@' in gebruiker else ''}"
+                     f"{', spatie/regeleinde aan de rand' if gebruiker != gebruiker.strip() else ''}; "
+                     f"wachtwoord {len(wachtwoord)} tekens"
+                     f"{', spatie/regeleinde aan de rand' if wachtwoord != wachtwoord.strip() else ''}")
+        gebruiker, wachtwoord = gebruiker.strip(), wachtwoord.strip("\r\n")
         self.s = sessie or requests.Session()
         token = base64.b64encode(f"{gebruiker}:{wachtwoord}".encode()).decode()
         self.s.headers.update({
@@ -85,7 +91,8 @@ class Portaal:
         r = self.s.get(self._basis() + route, params=params, timeout=60)
         if r.status_code == 401:
             raise SystemExit("STOP: inloggen op het portaal mislukt (401). Kloppen de secrets "
-                             "MATTISSON_GEBRUIKER / MATTISSON_WACHTWOORD nog?")
+                             "MATTISSON_GEBRUIKER / MATTISSON_WACHTWOORD nog? "
+                             f"[api {self.basis}; {self.diag}; antwoord: {zonder_prijzen_tekst(r.text)[:200]}]")
         r.raise_for_status()
         return r.json() if r.content else None
 
