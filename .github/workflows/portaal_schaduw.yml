@@ -9,7 +9,7 @@ on:
     paths:
       - "portaal.py"
       - ".github/workflows/portaal_schaduw.yml"
-  # schedule staat uit tot het inloggen werkt (anders telkens een mislukte login -> risico op blokkade)
+  # schedule staat uit tot het inloggen werkt (anders telkens een mislukte login -> risico op blokkade); secrets 02-12 aangepast
   workflow_dispatch:
 
 permissions:
