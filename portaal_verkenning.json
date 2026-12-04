@@ -1,10 +1,10 @@
 {
- "tijd_utc": "2026-12-04 13:58",
+ "tijd_utc": "2026-12-04 23:38",
  "portaal_artikelen": 457,
  "portaal_meldt": 457,
  "voorraadkleuren": {
-  "green": 440,
-  "red": 17
+  "green": 444,
+  "red": 13
  },
  "matrix_artikelen": 0,
  "sleutels_artikel": [
@@ -126,12 +126,12 @@
   }
  ],
  "telling_feed": {
-  "beschikbaar": 431,
-  "niet_beschikbaar": 49,
+  "beschikbaar": 434,
+  "niet_beschikbaar": 46,
   "uit_portaal": 35,
   "onbekende_kleur": 0,
   "zonder_code": 0,
-  "gewijzigd": 2
+  "gewijzigd": 3
  },
  "regels_feed": 480,
  "nieuw_in_portaal_niet_in_feed": [
