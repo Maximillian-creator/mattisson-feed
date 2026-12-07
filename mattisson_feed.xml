@@ -1736,7 +1736,7 @@
     <price>15.95</price>
     <actieprijs>11.96</actieprijs>
     <quantity>0</quantity>
-    <available>true</available>
+    <available>false</available>
     <handle>biologische-ginkgo-biloba-capsules</handle>
     <option1 />
   </product>
@@ -4388,7 +4388,7 @@
     <price>28.95</price>
     <actieprijs>21.71</actieprijs>
     <quantity>0</quantity>
-    <available>false</available>
+    <available>true</available>
     <handle>vegan-multi-man-60-capsules</handle>
     <option1 />
   </product>
