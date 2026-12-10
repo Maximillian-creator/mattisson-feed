@@ -692,7 +692,7 @@
     <price>14.95</price>
     <actieprijs>11.21</actieprijs>
     <quantity>0</quantity>
-    <available>false</available>
+    <available>true</available>
     <handle>rozenbottel-poeder</handle>
     <option1 />
   </product>
@@ -968,7 +968,7 @@
     <price>29.95</price>
     <actieprijs>22.46</actieprijs>
     <quantity>0</quantity>
-    <available>false</available>
+    <available>true</available>
     <handle>absolute-alkagreens-poeder</handle>
     <option1 />
   </product>
@@ -1292,7 +1292,7 @@
     <price>5.45</price>
     <actieprijs>4.09</actieprijs>
     <quantity>0</quantity>
-    <available>false</available>
+    <available>true</available>
     <handle>biologisch-hennepzaad-ongepeld</handle>
     <option1 />
   </product>
@@ -1520,7 +1520,7 @@
     <price>4.95</price>
     <actieprijs>3.71</actieprijs>
     <quantity>0</quantity>
-    <available>false</available>
+    <available>true</available>
     <handle>biologisch-golden-lijnzaad</handle>
     <option1 />
   </product>
@@ -3116,7 +3116,7 @@
     <price>17.95</price>
     <actieprijs>13.46</actieprijs>
     <quantity>0</quantity>
-    <available>false</available>
+    <available>true</available>
     <handle>pompoenpitolie-met-vitamine-e-1000mg-60-capsules</handle>
     <option1 />
   </product>
