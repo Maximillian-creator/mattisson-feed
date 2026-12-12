@@ -1,5 +1,5 @@
 {
- "tijd_utc": "2026-12-11 21:41",
+ "tijd_utc": "2026-12-12 20:23",
  "portaal_artikelen": 457,
  "portaal_meldt": 457,
  "voorraadkleuren": {
@@ -131,7 +131,7 @@
   "uit_portaal": 35,
   "onbekende_kleur": 0,
   "zonder_code": 0,
-  "gewijzigd": 1
+  "gewijzigd": 0
  },
  "regels_feed": 480,
  "nieuw_in_portaal_niet_in_feed": [
