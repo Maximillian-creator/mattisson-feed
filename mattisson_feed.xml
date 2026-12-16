@@ -572,7 +572,7 @@
     <price>25.95</price>
     <actieprijs>19.46</actieprijs>
     <quantity>0</quantity>
-    <available>false</available>
+    <available>true</available>
     <handle>biologische-runder-botten-bouillon</handle>
     <option1 />
   </product>
@@ -608,7 +608,7 @@
     <price>14.95</price>
     <actieprijs>11.21</actieprijs>
     <quantity>0</quantity>
-    <available>false</available>
+    <available>true</available>
     <handle>kelp-algen-extract-met-jodium-75mg-tabletten</handle>
     <option1 />
   </product>
@@ -1364,7 +1364,7 @@
     <price>21.95</price>
     <actieprijs>16.46</actieprijs>
     <quantity>0</quantity>
-    <available>true</available>
+    <available>false</available>
     <handle>biologische-vegan-proteine-blend-poeder-67</handle>
     <option1 />
   </product>
