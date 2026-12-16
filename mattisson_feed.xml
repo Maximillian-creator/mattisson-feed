@@ -20,7 +20,7 @@
     <price>12.95</price>
     <actieprijs>9.71</actieprijs>
     <quantity>0</quantity>
-    <available>true</available>
+    <available>false</available>
     <handle>alkabalans-zuur-base-kruidenthee-losse-thee</handle>
     <option1 />
   </product>
@@ -572,7 +572,7 @@
     <price>25.95</price>
     <actieprijs>19.46</actieprijs>
     <quantity>0</quantity>
-    <available>true</available>
+    <available>false</available>
     <handle>biologische-runder-botten-bouillon</handle>
     <option1 />
   </product>
@@ -608,7 +608,7 @@
     <price>14.95</price>
     <actieprijs>11.21</actieprijs>
     <quantity>0</quantity>
-    <available>true</available>
+    <available>false</available>
     <handle>kelp-algen-extract-met-jodium-75mg-tabletten</handle>
     <option1 />
   </product>
@@ -1052,7 +1052,7 @@
     <price>7.95</price>
     <actieprijs>5.96</actieprijs>
     <quantity>0</quantity>
-    <available>true</available>
+    <available>false</available>
     <handle>biologische-carobe-poeder</handle>
     <option1 />
   </product>
@@ -1100,7 +1100,7 @@
     <price>22.95</price>
     <actieprijs>17.21</actieprijs>
     <quantity>0</quantity>
-    <available>true</available>
+    <available>false</available>
     <handle>runder-collageen-poeder-peptanr-puur</handle>
     <option1 />
   </product>
@@ -1292,7 +1292,7 @@
     <price>5.45</price>
     <actieprijs>4.09</actieprijs>
     <quantity>0</quantity>
-    <available>true</available>
+    <available>false</available>
     <handle>biologisch-hennepzaad-ongepeld</handle>
     <option1 />
   </product>
@@ -1664,7 +1664,7 @@
     <price>20.95</price>
     <actieprijs>15.71</actieprijs>
     <quantity>0</quantity>
-    <available>true</available>
+    <available>false</available>
     <handle>biologische-mct-olie-blend-c8-c10</handle>
     <option1 />
   </product>
@@ -2108,7 +2108,7 @@
     <price>7.95</price>
     <actieprijs>5.96</actieprijs>
     <quantity>0</quantity>
-    <available>true</available>
+    <available>false</available>
     <handle>biologische-granaatappel-sap</handle>
     <option1 />
   </product>
@@ -2924,7 +2924,7 @@
     <price>12.95</price>
     <actieprijs>9.71</actieprijs>
     <quantity>0</quantity>
-    <available>true</available>
+    <available>false</available>
     <handle>biologisch-cacao-poeder</handle>
     <option1>300 g</option1>
   </product>
@@ -2984,7 +2984,7 @@
     <price>6.95</price>
     <actieprijs>5.21</actieprijs>
     <quantity>0</quantity>
-    <available>true</available>
+    <available>false</available>
     <handle>biologische-runder-botten-bouillon-beef-bone-broth-240-ml</handle>
     <option1 />
   </product>
@@ -3284,7 +3284,7 @@
     <price>13.95</price>
     <actieprijs>10.46</actieprijs>
     <quantity>0</quantity>
-    <available>true</available>
+    <available>false</available>
     <handle>vegan-vitamine-d3-75-mcg-3000-ie-60-capsules</handle>
     <option1 />
   </product>
@@ -3896,7 +3896,7 @@
     <price>27.95</price>
     <actieprijs>20.96</actieprijs>
     <quantity>0</quantity>
-    <available>true</available>
+    <available>false</available>
     <handle>vegan-bcaa-120-capsules</handle>
     <option1 />
   </product>
@@ -4388,7 +4388,7 @@
     <price>28.95</price>
     <actieprijs>21.71</actieprijs>
     <quantity>0</quantity>
-    <available>true</available>
+    <available>false</available>
     <handle>vegan-multi-man-60-capsules</handle>
     <option1 />
   </product>
@@ -5216,7 +5216,7 @@
     <price>26.95</price>
     <actieprijs>20.21</actieprijs>
     <quantity>0</quantity>
-    <available>true</available>
+    <available>false</available>
     <handle>biologische-psyllium-vezels-750-gram</handle>
     <option1 />
   </product>
