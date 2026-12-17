@@ -140,7 +140,7 @@
     <price>17.95</price>
     <actieprijs>13.46</actieprijs>
     <quantity>0</quantity>
-    <available>false</available>
+    <available>true</available>
     <handle>biologische-brandnetelwortel-210mg-capsules</handle>
     <option1 />
   </product>
@@ -3284,7 +3284,7 @@
     <price>13.95</price>
     <actieprijs>10.46</actieprijs>
     <quantity>0</quantity>
-    <available>false</available>
+    <available>true</available>
     <handle>vegan-vitamine-d3-75-mcg-3000-ie-60-capsules</handle>
     <option1 />
   </product>
