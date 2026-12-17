@@ -1052,7 +1052,7 @@
     <price>7.95</price>
     <actieprijs>5.96</actieprijs>
     <quantity>0</quantity>
-    <available>false</available>
+    <available>true</available>
     <handle>biologische-carobe-poeder</handle>
     <option1 />
   </product>
@@ -1100,7 +1100,7 @@
     <price>22.95</price>
     <actieprijs>17.21</actieprijs>
     <quantity>0</quantity>
-    <available>false</available>
+    <available>true</available>
     <handle>runder-collageen-poeder-peptanr-puur</handle>
     <option1 />
   </product>
@@ -2096,7 +2096,7 @@
     <price>10.95</price>
     <actieprijs>8.21</actieprijs>
     <quantity>0</quantity>
-    <available>false</available>
+    <available>true</available>
     <handle>biologische-cranberry-sap-ongezoet</handle>
     <option1 />
   </product>
@@ -2108,7 +2108,7 @@
     <price>7.95</price>
     <actieprijs>5.96</actieprijs>
     <quantity>0</quantity>
-    <available>false</available>
+    <available>true</available>
     <handle>biologische-granaatappel-sap</handle>
     <option1 />
   </product>
