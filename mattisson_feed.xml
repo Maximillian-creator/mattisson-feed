@@ -1292,7 +1292,7 @@
     <price>5.45</price>
     <actieprijs>4.09</actieprijs>
     <quantity>0</quantity>
-    <available>false</available>
+    <available>true</available>
     <handle>biologisch-hennepzaad-ongepeld</handle>
     <option1 />
   </product>
@@ -1520,7 +1520,7 @@
     <price>4.95</price>
     <actieprijs>3.71</actieprijs>
     <quantity>0</quantity>
-    <available>false</available>
+    <available>true</available>
     <handle>biologisch-golden-lijnzaad</handle>
     <option1 />
   </product>
@@ -2612,7 +2612,7 @@
     <price>25.95</price>
     <actieprijs>19.46</actieprijs>
     <quantity>0</quantity>
-    <available>false</available>
+    <available>true</available>
     <handle>goji-bessen-gedroogd</handle>
     <option1>1000 g</option1>
   </product>
@@ -3896,7 +3896,7 @@
     <price>27.95</price>
     <actieprijs>20.96</actieprijs>
     <quantity>0</quantity>
-    <available>false</available>
+    <available>true</available>
     <handle>vegan-bcaa-120-capsules</handle>
     <option1 />
   </product>
