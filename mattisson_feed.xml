@@ -5588,7 +5588,7 @@
     <price>13.95</price>
     <actieprijs>10.46</actieprijs>
     <quantity>0</quantity>
-    <available>true</available>
+    <available>false</available>
     <handle>biologische-edelgistvlokken</handle>
     <option1>200 g</option1>
   </product>
