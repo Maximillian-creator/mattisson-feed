@@ -5276,7 +5276,7 @@
     <price>6.95</price>
     <actieprijs>5.21</actieprijs>
     <quantity>0</quantity>
-    <available>true</available>
+    <available>false</available>
     <handle>biologische-psyllium-husk-vezels</handle>
     <option1>90 g</option1>
   </product>
@@ -5660,7 +5660,7 @@
     <price>69.95</price>
     <actieprijs>52.46</actieprijs>
     <quantity>0</quantity>
-    <available>true</available>
+    <available>false</available>
     <handle>biologische-wei-proteine-poeder-vanille-75</handle>
     <option1>1000 g</option1>
   </product>
