@@ -1364,7 +1364,7 @@
     <price>21.95</price>
     <actieprijs>16.46</actieprijs>
     <quantity>0</quantity>
-    <available>false</available>
+    <available>true</available>
     <handle>biologische-vegan-proteine-blend-poeder-67</handle>
     <option1 />
   </product>
@@ -1532,7 +1532,7 @@
     <price>4.95</price>
     <actieprijs>3.71</actieprijs>
     <quantity>0</quantity>
-    <available>false</available>
+    <available>true</available>
     <handle>biologische-rijstmeel</handle>
     <option1 />
   </product>
@@ -1664,7 +1664,7 @@
     <price>20.95</price>
     <actieprijs>15.71</actieprijs>
     <quantity>0</quantity>
-    <available>false</available>
+    <available>true</available>
     <handle>biologische-mct-olie-blend-c8-c10</handle>
     <option1 />
   </product>
@@ -2984,7 +2984,7 @@
     <price>6.95</price>
     <actieprijs>5.21</actieprijs>
     <quantity>0</quantity>
-    <available>false</available>
+    <available>true</available>
     <handle>biologische-runder-botten-bouillon-beef-bone-broth-240-ml</handle>
     <option1 />
   </product>
@@ -3092,7 +3092,7 @@
     <price>20.95</price>
     <actieprijs>15.71</actieprijs>
     <quantity>0</quantity>
-    <available>true</available>
+    <available>false</available>
     <handle>collageen-booster-capsules</handle>
     <option1 />
   </product>
@@ -3284,7 +3284,7 @@
     <price>13.95</price>
     <actieprijs>10.46</actieprijs>
     <quantity>0</quantity>
-    <available>true</available>
+    <available>false</available>
     <handle>vegan-vitamine-d3-75-mcg-3000-ie-60-capsules</handle>
     <option1 />
   </product>
@@ -4388,7 +4388,7 @@
     <price>28.95</price>
     <actieprijs>21.71</actieprijs>
     <quantity>0</quantity>
-    <available>false</available>
+    <available>true</available>
     <handle>vegan-multi-man-60-capsules</handle>
     <option1 />
   </product>
@@ -4652,7 +4652,7 @@
     <price>17.95</price>
     <actieprijs>13.46</actieprijs>
     <quantity>0</quantity>
-    <available>false</available>
+    <available>true</available>
     <handle>biologisch-sint-janskruid-extract-90-capsules</handle>
     <option1 />
   </product>
@@ -5276,7 +5276,7 @@
     <price>6.95</price>
     <actieprijs>5.21</actieprijs>
     <quantity>0</quantity>
-    <available>false</available>
+    <available>true</available>
     <handle>biologische-psyllium-husk-vezels</handle>
     <option1>90 g</option1>
   </product>
@@ -5588,7 +5588,7 @@
     <price>13.95</price>
     <actieprijs>10.46</actieprijs>
     <quantity>0</quantity>
-    <available>false</available>
+    <available>true</available>
     <handle>biologische-edelgistvlokken</handle>
     <option1>200 g</option1>
   </product>
