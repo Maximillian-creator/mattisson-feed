@@ -680,7 +680,7 @@
     <price>8.95</price>
     <actieprijs>6.71</actieprijs>
     <quantity>0</quantity>
-    <available>true</available>
+    <available>false</available>
     <handle>keltisch-zeezout-met-algen</handle>
     <option1 />
   </product>
@@ -2924,7 +2924,7 @@
     <price>12.95</price>
     <actieprijs>9.71</actieprijs>
     <quantity>0</quantity>
-    <available>false</available>
+    <available>true</available>
     <handle>biologisch-cacao-poeder</handle>
     <option1>300 g</option1>
   </product>
@@ -5216,7 +5216,7 @@
     <price>26.95</price>
     <actieprijs>20.21</actieprijs>
     <quantity>0</quantity>
-    <available>false</available>
+    <available>true</available>
     <handle>biologische-psyllium-vezels-750-gram</handle>
     <option1 />
   </product>
