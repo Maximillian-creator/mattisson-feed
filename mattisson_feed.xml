@@ -680,7 +680,7 @@
     <price>8.95</price>
     <actieprijs>6.71</actieprijs>
     <quantity>0</quantity>
-    <available>false</available>
+    <available>true</available>
     <handle>keltisch-zeezout-met-algen</handle>
     <option1 />
   </product>
@@ -2984,7 +2984,7 @@
     <price>6.95</price>
     <actieprijs>5.21</actieprijs>
     <quantity>0</quantity>
-    <available>true</available>
+    <available>false</available>
     <handle>biologische-runder-botten-bouillon-beef-bone-broth-240-ml</handle>
     <option1 />
   </product>
