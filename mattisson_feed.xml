@@ -1016,7 +1016,7 @@
     <price>3.95</price>
     <actieprijs>2.96</actieprijs>
     <quantity>0</quantity>
-    <available>true</available>
+    <available>false</available>
     <handle>biologisch-lijnzaad-gebroken</handle>
     <option1 />
   </product>
@@ -1808,7 +1808,7 @@
     <price>24.95</price>
     <actieprijs>18.71</actieprijs>
     <quantity>0</quantity>
-    <available>true</available>
+    <available>false</available>
     <handle>royal-jelly-koninginnegelei-60-capsules</handle>
     <option1 />
   </product>
@@ -2924,7 +2924,7 @@
     <price>12.95</price>
     <actieprijs>9.71</actieprijs>
     <quantity>0</quantity>
-    <available>false</available>
+    <available>true</available>
     <handle>biologisch-cacao-poeder</handle>
     <option1>300 g</option1>
   </product>
@@ -4352,7 +4352,7 @@
     <price>28.95</price>
     <actieprijs>21.71</actieprijs>
     <quantity>0</quantity>
-    <available>true</available>
+    <available>false</available>
     <handle>vegan-multi-vrouw-60-capsules</handle>
     <option1 />
   </product>
