@@ -2924,7 +2924,7 @@
     <price>12.95</price>
     <actieprijs>9.71</actieprijs>
     <quantity>0</quantity>
-    <available>true</available>
+    <available>false</available>
     <handle>biologisch-cacao-poeder</handle>
     <option1>300 g</option1>
   </product>
@@ -2936,7 +2936,7 @@
     <price>14.95</price>
     <actieprijs>11.21</actieprijs>
     <quantity>0</quantity>
-    <available>true</available>
+    <available>false</available>
     <handle>biologische-ghee-geklaarde-boter</handle>
     <option1>300 g</option1>
   </product>
@@ -5108,7 +5108,7 @@
     <price>22.95</price>
     <actieprijs>17.21</actieprijs>
     <quantity>0</quantity>
-    <available>true</available>
+    <available>false</available>
     <handle>lactase-optiferm-3000-fcc-90-capsules</handle>
     <option1 />
   </product>
@@ -5276,7 +5276,7 @@
     <price>6.95</price>
     <actieprijs>5.21</actieprijs>
     <quantity>0</quantity>
-    <available>true</available>
+    <available>false</available>
     <handle>biologische-psyllium-husk-vezels</handle>
     <option1>90 g</option1>
   </product>
